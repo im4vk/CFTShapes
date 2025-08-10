@@ -1,0 +1,12 @@
+<svg width="256" height="256" viewBox="0 0 200 240" xmlns="http://www.w3.org/2000/svg">
+  <!-- Bold outline Letter A: outer and inner contours as closed paths -->
+  <path d="
+           M 20 220 L 100 30 L 180 220 Z
+           M 50 220 L 100 110 L 150 220 Z
+         "
+        fill="none" stroke="black" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Optional crossbar outline to emphasize the A shape -->
+  <path d="M 65 155 L 135 155 L 130 170 L 70 170 Z" fill="none" stroke="black" stroke-width="2"/>
+</svg>
+
+
